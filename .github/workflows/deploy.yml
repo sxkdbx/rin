@@ -240,7 +240,6 @@ jobs:
           QUEUE_NAME: ${{ vars.QUEUE_NAME }}
           SITE_DOMAIN: ${{ vars.SITE_DOMAIN }}
           SITE_BUCKET_NAME: ${{ vars.SITE_BUCKET_NAME }}
-          MEDIA_BUCKET_NAME: ${{ vars.MEDIA_BUCKET_NAME }}
           WORKER_MIRROR_DOMAINS: ${{ vars.WORKER_MIRROR_DOMAINS }}
           CLOUDFLARE_ZONE_ID: ${{ vars.CLOUDFLARE_ZONE_ID }}
           CLOUDFLARE_ZONE_NAME: ${{ vars.CLOUDFLARE_ZONE_NAME }}
